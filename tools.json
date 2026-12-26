@@ -1,0 +1,194 @@
+[
+ {
+  "name": "Reorder point",
+  "unit": "units",
+  "fields": [
+   {
+    "label": "Daily sales",
+    "default": 14.0
+   },
+   {
+    "label": "Lead time days",
+    "default": 6.0
+   },
+   {
+    "label": "Safety stock",
+    "default": 30.0
+   }
+  ],
+  "expr": "a*b+c"
+ },
+ {
+  "name": "Days of stock",
+  "unit": "days",
+  "fields": [
+   {
+    "label": "Stock units",
+    "default": 420.0
+   },
+   {
+    "label": "Daily sales",
+    "default": 14.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Stock value",
+  "unit": "\u20ac",
+  "fields": [
+   {
+    "label": "Units",
+    "default": 420.0
+   },
+   {
+    "label": "Unit cost (\u20ac)",
+    "default": 11.5
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "Sell-through rate",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Units sold",
+    "default": 310.0
+   },
+   {
+    "label": "Units received",
+    "default": 400.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Dead stock value",
+  "unit": "\u20ac",
+  "fields": [
+   {
+    "label": "Dead units",
+    "default": 65.0
+   },
+   {
+    "label": "Unit cost (\u20ac)",
+    "default": 11.5
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "Shrinkage rate",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Missing units",
+    "default": 9.0
+   },
+   {
+    "label": "Counted units",
+    "default": 900.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Order quantity guide",
+  "unit": "units",
+  "fields": [
+   {
+    "label": "Daily sales",
+    "default": 14.0
+   },
+   {
+    "label": "Cover days",
+    "default": 21.0
+   },
+   {
+    "label": "Stock now",
+    "default": 120.0
+   }
+  ],
+  "expr": "a*b-c"
+ },
+ {
+  "name": "Gross margin on stock",
+  "unit": "\u20ac",
+  "fields": [
+   {
+    "label": "Units",
+    "default": 420.0
+   },
+   {
+    "label": "Sell price (\u20ac)",
+    "default": 24.0
+   },
+   {
+    "label": "Unit cost (\u20ac)",
+    "default": 11.5
+   }
+  ],
+  "expr": "a*(b-c)"
+ },
+ {
+  "name": "Storage cost monthly",
+  "unit": "\u20ac/month",
+  "fields": [
+   {
+    "label": "Pallets",
+    "default": 18.0
+   },
+   {
+    "label": "Cost per pallet (\u20ac)",
+    "default": 24.0
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "Stock turns yearly",
+  "unit": "turns/year",
+  "fields": [
+   {
+    "label": "Yearly units sold",
+    "default": 5100.0
+   },
+   {
+    "label": "Average stock",
+    "default": 420.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "ABC top share",
+  "unit": "% revenue",
+  "fields": [
+   {
+    "label": "Top items revenue (\u20ac)",
+    "default": 62000.0
+   },
+   {
+    "label": "Total revenue (\u20ac)",
+    "default": 94000.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Expiry risk value",
+  "unit": "\u20ac",
+  "fields": [
+   {
+    "label": "Units expiring soon",
+    "default": 48.0
+   },
+   {
+    "label": "Unit cost (\u20ac)",
+    "default": 6.2
+   }
+  ],
+  "expr": "a*b"
+ }
+]
